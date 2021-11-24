@@ -1,0 +1,1 @@
+This repository is the early Tonzhon Lite, now Tonzhon Lite has been split into tonzhon-lite, tonzhon-lite-server and tonzhon-lite-mobile.
