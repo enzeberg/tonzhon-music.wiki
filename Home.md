@@ -1,1 +1,1 @@
-This repository is the early Tonzhon Lite, now Tonzhon Lite has been split into `tonzhon-lite`, `tonzhon-lite-server` and `tonzhon-lite-mobile`.
+铜钟是一个音乐聚合网站。你可以在铜钟上聆听来自 QQ 音乐、网易云音乐和酷我音乐三家平台的音乐。
